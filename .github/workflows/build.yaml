@@ -50,7 +50,7 @@ jobs:
 
       - name: Get app information
         id: info
-        uses: home-assistant/actions/helpers/info@9e9565e68f5a70d874202871f4c4064d23814235 # master
+        uses: home-assistant/actions/helpers/info@b379f2a9b424a9f96f6a40905d6c60cf5dae277b # master
         with:
           path: ${{ steps.parse.outputs.addon_path }}
 
